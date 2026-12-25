@@ -1,15 +1,15 @@
 # Olá, eu sou Sarton Lemos 👋
 
-Trabalho com desenvolvimento web usando **Next.js, TypeScript e Supabase**, com foco em transformar dados comerciais em decisões.
+Trabalho com desenvolvimento web usando **Next.js, TypeScript e Supabase**, com foco em transformar dados em decisões.
 
-## Projeto em destaque
+## O que tenho construído
 
-### [Dashboard de Performance Comercial](https://github.com/sartonlemos/dashboard-performance-comercial)
+### Painel de indicadores (projeto privado)
 
-Painel que transforma a planilha diária de uma rede de agências em indicadores, rankings, projeções e prioridades de ação.
+Aplicação web que transforma planilhas em indicadores, rankings, projeções e prioridades de ação.
 
 - Importação de Excel com validação e conferência automática dos totais
-- Permissões por perfil, aplicadas no sistema e no banco (RLS)
+- Permissões por perfil, aplicadas no sistema e no banco de dados (RLS)
 - Regras de negócio isoladas e cobertas por testes automatizados
 - Lint, testes e build executados a cada envio
 
